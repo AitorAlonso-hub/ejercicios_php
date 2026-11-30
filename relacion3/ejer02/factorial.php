@@ -1,6 +1,5 @@
 <?php
 
-// Función normal: utiliza un bucle for
 function factorial($num)
 {
     $resultado = 1;
@@ -10,15 +9,4 @@ function factorial($num)
     }
 
     return $resultado;
-}
-
-
-// Función recursiva: se llama a sí misma
-function factorialRecursivo($num)
-{
-    if ($num <= 1) {
-        return 1;
-    }
-
-    return $num * factorialRecursivo($num - 1);
 }

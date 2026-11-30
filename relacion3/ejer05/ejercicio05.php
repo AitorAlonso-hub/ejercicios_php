@@ -176,7 +176,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                         <?php } ?>
 
                         <!-- Formulario -->
-                        <form action="" method="POST" id="formulario">
+                        <form action="<?php echo htmlspecialchars($_SERVER['PHP_SELF'], ENT_QUOTES, 'UTF-8'); ?>" method="POST" id="formulario">
 
                             <div class="mb-3">
                                 <label for="nombre" class="form-label">Nombre:</label>

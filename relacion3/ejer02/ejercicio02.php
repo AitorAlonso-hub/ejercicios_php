@@ -13,9 +13,9 @@
     <link rel="stylesheet" href="style.css">
 </head>
 
-<body class="bg-light">
+<body>
 
-    <header class="bg-primary text-white text-center p-4">
+    <header class="text-white text-center p-4">
         <h1>Calculadora de factoriales</h1>
         <p>Ejercicio 2 - Relación 3</p>
     </header>
@@ -58,8 +58,9 @@
 
                 <?php
 
-                // Incluimos el archivo que contiene las funciones
-                require_once "factorial.php";
+                // Incluimos los archivos que contienen las funciones
+                include "factorial.php";
+                include "factorialRecursivo.php";
 
                 if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
@@ -114,7 +115,7 @@
 
     </main>
 
-    <footer class="bg-danger text-white text-center p-3 mt-5">
+    <footer class="text-white text-center p-3 mt-5">
         Desarrollo Web en Entorno Servidor
     </footer>
 

@@ -49,7 +49,7 @@
 
                 echo '<p>Array original:</p>';
                 echo '<pre>';
-                print_r($datos);
+                echo "<p>" . implode(",", $datos) . "</p>";
                 echo '</pre>';
 
                 // Ordenamos el array original
@@ -57,7 +57,7 @@
 
                 echo '<p>Array ordenado:</p>';
                 echo '<pre>';
-                print_r($datos);
+                echo "<p>" . implode(",", $datos) . "</p>";
                 echo '</pre>';
 
 
@@ -72,7 +72,7 @@
 
                 echo '<p>Array original:</p>';
                 echo '<pre>';
-                print_r($numeros);
+                echo "<p>" . implode(",", $numeros) . "</p>";
                 echo '</pre>';
 
                 // Ordenamos el array original
@@ -80,7 +80,7 @@
 
                 echo '<p>Array ordenado:</p>';
                 echo '<pre>';
-                print_r($numeros);
+                echo "<p>" . implode(",", $numeros) . "</p>";
                 echo '</pre>';
 
                 ?>
