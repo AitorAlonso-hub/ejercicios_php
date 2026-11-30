@@ -8,8 +8,7 @@ function esPrimo($num)
         return false;
     }
 
-    for ($i = 2; $i < $num; $i++) {
-
+    for ($i = 2; $i <= sqrt($num); $i++) {
         if ($num % $i == 0) {
             return false;
         }
