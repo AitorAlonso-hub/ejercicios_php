@@ -5,11 +5,11 @@ class Restaurante
     public string $tipoCocina;
     public array $ratings;
 
-    function __construct($nombre, $tipoCocina, $ratings)
+    function __construct($nombre, $tipoCocina, $ratings = [])
     {
         $this->nombre = $nombre;
         $this->tipoCocina = $tipoCocina;
-        $this->ratings[] = $ratings;
+        $this->ratings = $ratings;
     }
     public function __destruct() {}
 
@@ -44,7 +44,7 @@ class Restaurante
         return array_sum($this->ratings) / count($this->ratings);
     }
 }
-$miRestaurante = new Restaurante("La Cantina", "Mexicana", " ");
+$miRestaurante = new Restaurante("La Cantina", "Mexicana", []);
 
 echo $miRestaurante . "<br>";
 
