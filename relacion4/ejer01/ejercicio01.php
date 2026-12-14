@@ -1,5 +1,5 @@
 <?php
-session_start();
+session_start(); //inicia una nueva sesión o reanuda la exisstnte mediante PHPSESSID
 ?>
 <!DOCTYPE html>
 <html lang="es">
